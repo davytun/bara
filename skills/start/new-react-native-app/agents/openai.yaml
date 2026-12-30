@@ -1,0 +1,4 @@
+interface:
+  display_name: "new react native app"
+  short_description: "the user starts a mobile app in an empty folder or explicitly asks to..."
+

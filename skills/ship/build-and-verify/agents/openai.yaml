@@ -1,0 +1,4 @@
+interface:
+  display_name: "build and verify"
+  short_description: "Run the checks configured by a React Native project and inspect the c..."
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "native integrations"
+  short_description: "a feature needs permissions, native configuration, a device API, or a..."
+

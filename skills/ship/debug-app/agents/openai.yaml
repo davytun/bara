@@ -1,0 +1,4 @@
+interface:
+  display_name: "debug app"
+  short_description: "the app crashes, hangs, shows wrong data, a build fails, or behavior..."
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "eas build"
+  short_description: "the user needs a development build, iOS build without a Mac, preview..."
+

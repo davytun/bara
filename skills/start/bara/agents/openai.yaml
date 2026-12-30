@@ -1,0 +1,6 @@
+interface:
+  display_name: "Build Any React Native App"
+  short_description: "the user is starting an app, asking what to do next, or wants the BAR..."
+policy:
+  allow_implicit_invocation: false
+

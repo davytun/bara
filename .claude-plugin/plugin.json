@@ -1,0 +1,46 @@
+{
+  "name": "bara",
+  "version": "1.0.0",
+  "description": "Plan, design, build, test, debug, and ship React Native apps with Expo or React Native Community CLI, including cloud iOS builds without a Mac.",
+  "author": {
+    "name": "davytun"
+  },
+  "repository": "https://github.com/davytun/bara-react-native",
+  "license": "MIT",
+  "keywords": [
+    "react-native",
+    "expo",
+    "ios",
+    "android",
+    "eas-build",
+    "mobile",
+    "skills",
+    "typescript"
+  ],
+  "skills": [
+    "./skills/start/bara",
+    "./skills/start/app-brief",
+    "./skills/start/new-react-native-app",
+    "./skills/plan/research",
+    "./skills/plan/clone",
+    "./skills/plan/user-stories",
+    "./skills/code/react-native",
+    "./skills/code/native-integrations",
+    "./skills/code/performance",
+    "./skills/code/improve-architecture",
+    "./skills/design/ux-design",
+    "./skills/design/native-design",
+    "./skills/design/design-system",
+    "./skills/design/layout-system",
+    "./skills/design/design-kit",
+    "./skills/design/design-from-app",
+    "./skills/design/app-icon",
+    "./skills/ship/build-and-verify",
+    "./skills/ship/drive-device",
+    "./skills/ship/test-app",
+    "./skills/ship/debug-app",
+    "./skills/ship/improve-loop",
+    "./skills/ship/eas-build",
+    "./skills/ship/app-store"
+  ]
+}

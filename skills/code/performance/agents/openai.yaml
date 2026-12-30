@@ -1,0 +1,4 @@
+interface:
+  display_name: "performance"
+  short_description: "a screen stutters, startup is slow, memory grows, a task blocks inter..."
+

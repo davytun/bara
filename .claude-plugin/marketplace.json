@@ -1,0 +1,23 @@
+{
+  "name": "bara",
+  "owner": {
+    "name": "davytun"
+  },
+  "description": "Agent skills for React Native apps built with Expo or the React Native Community CLI.",
+  "plugins": [
+    {
+      "name": "bara",
+      "source": "./",
+      "description": "Plan, build, verify, and ship React Native apps on Android and iOS, with cloud iOS builds for developers without a Mac.",
+      "category": "development",
+      "keywords": [
+        "react-native",
+        "expo",
+        "android",
+        "ios",
+        "mobile",
+        "skills"
+      ]
+    }
+  ]
+}
