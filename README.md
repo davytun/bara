@@ -72,24 +72,24 @@ idea -> research (optional) -> clone/reference audit (optional) -> app-brief
 ### Codex
 
 ```bash
-codex plugin marketplace add davytun/bara-react-native
+codex plugin marketplace add davytun/bara
 codex plugin add bara@bara
 ```
 
 ### Claude Code
 
 ```text
-/plugin marketplace add davytun/bara-react-native
+/plugin marketplace add davytun/bara
 /plugin install bara@bara
 ```
 
 ### Other agents with skills.sh support
 
 ```bash
-npx skills@latest add davytun/bara-react-native -a <agent>
+npx skills@latest add davytun/bara -a <agent>
 ```
 
-Replace `davytun/bara-react-native` after publishing your fork. You can also copy individual `skills/**/SKILL.md` directories into an agent’s supported skill location.
+You can also copy individual `skills/**/SKILL.md` directories into an agent’s supported skill location.
 
 ## Requirements and limits
 
@@ -107,4 +107,5 @@ Framework commands and platform limits change. Before a tool skill gives a versi
 ## License
 
 MIT. See [LICENSE](LICENSE). This adaptation retains the upstream BAIA attribution notice; BARA’s original material is not an official BAIA release.
+
 
